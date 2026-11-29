@@ -1,0 +1,10 @@
+C:\build\appsettings.Development.json
+C:\build\appsettings.json
+C:\build\CarSiteDemo.dll
+C:\build\CarSiteDemo.deps.json
+C:\build\CarSiteDemo.runtimeconfig.json
+C:\build\CarSiteDemo.pdb
+C:\build\Microsoft.OpenApi.dll
+C:\build\Swashbuckle.AspNetCore.Swagger.dll
+C:\build\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\build\Swashbuckle.AspNetCore.SwaggerUI.dll

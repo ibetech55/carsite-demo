@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: car-site-pod
+  labels:
+    app: car-site
+spec:
+  containers:
+    - name: car-site
+      image: pibewiro55/car-site-demo:1.0.0

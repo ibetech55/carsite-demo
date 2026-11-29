@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "CarSiteDemo.Controllers.CarController",
+    "Method": "GetCars",
+    "RelativePath": "car",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CarSiteDemo.Controllers.CarController",
+    "Method": "CreateCar",
+    "RelativePath": "car",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "body",
+        "Type": "CarSiteDemo.Models.CreateCarBody",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

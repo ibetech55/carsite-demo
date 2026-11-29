@@ -1,0 +1,10 @@
+C:\Users\pibew\Desktop\CarSiteDemo\build\appsettings.Development.json
+C:\Users\pibew\Desktop\CarSiteDemo\build\appsettings.json
+C:\Users\pibew\Desktop\CarSiteDemo\build\CarSiteDemo.dll
+C:\Users\pibew\Desktop\CarSiteDemo\build\CarSiteDemo.deps.json
+C:\Users\pibew\Desktop\CarSiteDemo\build\CarSiteDemo.runtimeconfig.json
+C:\Users\pibew\Desktop\CarSiteDemo\build\CarSiteDemo.pdb
+C:\Users\pibew\Desktop\CarSiteDemo\build\Microsoft.OpenApi.dll
+C:\Users\pibew\Desktop\CarSiteDemo\build\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\pibew\Desktop\CarSiteDemo\build\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\pibew\Desktop\CarSiteDemo\build\Swashbuckle.AspNetCore.SwaggerUI.dll

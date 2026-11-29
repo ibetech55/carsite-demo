@@ -8,3 +8,4 @@ spec:
   containers:
     - name: car-site
       image: pibewiro55/car-site-demo:1.0.0
+      imagePullPolicy: Always

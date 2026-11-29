@@ -8,6 +8,15 @@ namespace CarSiteDemo
 
             builder.Services.AddControllers();
 
+            builder.Services.AddCors((options) =>
+            {
+                options.AddPolicy("BrandMSCors", builder => {
+                    builder.WithOrigins(["http://localhost:4200"])
+                    .AllowAnyMethod()
+                    .AllowAnyHeader();
+                });
+            });
+
             builder.Services.AddSwaggerGen();
 
             var app = builder.Build();
@@ -20,6 +29,9 @@ namespace CarSiteDemo
                     options.RoutePrefix = string.Empty;
                 });
             }
+
+             app.UseCors("BrandMSCors");
+
 
             app.MapControllers();
 
